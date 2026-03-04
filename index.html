@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en" data-ga-id="G-XXXXXXXXXX" data-page="home">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Site Template</title>
+  <meta name="description" content="Reusable personal/academic website template with research, talks, teaching, team, about, and blog sections." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&amp;family=Google+Sans+Flex:opsz,wght@8..144,400..700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;family=Rajdhani:wght@500;600;700&amp;family=Orbitron:wght@500;600;700&amp;family=Source+Sans+3:wght@400;500;600;700&amp;family=Merriweather:wght@400;700&amp;family=Noto+Sans+SC:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var root = document.documentElement;
+        var storedTheme = localStorage.getItem('site-theme');
+        var themeSource = localStorage.getItem('site-theme-source');
+        if (themeSource === 'manual' && (storedTheme === 'light' || storedTheme === 'dark')) {
+          root.setAttribute('data-theme', storedTheme);
+          return;
+        }
+        var prefersDark =
+          typeof window.matchMedia === 'function' &&
+          window.matchMedia('(prefers-color-scheme: dark)').matches;
+        root.setAttribute('data-theme', prefersDark ? 'dark' : 'light');
+      } catch (error) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/site.css" />
+
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="Go to home">Site Template</a>
+      <div class="nav-controls">
+        <button class="theme-toggle" type="button" aria-label="Toggle theme" aria-pressed="false" data-active-icon="sun">
+          <span class="theme-toggle__icon theme-toggle__icon--sun" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2.5V5.1"></path>
+              <path d="M12 18.9V21.5"></path>
+              <path d="M2.5 12H5.1"></path>
+              <path d="M18.9 12H21.5"></path>
+              <path d="M5.2 5.2L7 7"></path>
+              <path d="M17 17L18.8 18.8"></path>
+              <path d="M17 7L18.8 5.2"></path>
+              <path d="M5.2 18.8L7 17"></path>
+            </svg>
+          </span>
+          <span class="theme-toggle__icon theme-toggle__icon--moon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" focusable="false">
+              <path d="M20.4 14.2a8.7 8.7 0 0 1-10.6-10.6A9.5 9.5 0 1 0 20.4 14.2z"></path>
+            </svg>
+          </span>
+          <span class="sr-only theme-toggle__text">Toggle theme</span>
+        </button>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="site-nav" aria-expanded="false">
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a class="nav-link" href="#home">Home</a>
+          <a class="nav-link" href="#research">Research</a>
+          <a class="nav-link" href="#talks">Talks</a>
+          <a class="nav-link" href="#teaching">Teaching</a>
+          <a class="nav-link" href="#team">Team</a>
+          <a class="nav-link" href="#about">About</a>
+          <a class="nav-link" href="#blog">Blog</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid reveal-up">
+        <div class="hero-portrait">
+          <img
+            src="assets/placeholders/avatar.svg"
+            data-theme-src-light="assets/placeholders/avatar.svg"
+            data-theme-src-dark="assets/placeholders/avatar.svg"
+            alt="Placeholder portrait"
+            loading="eager"
+          />
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow">Template Site · Academic Portfolio</p>
+          <h1>Your Name Here</h1>
+          <p class="hero-title">
+            Your Title<br />
+            Department or Team<br />
+            Institution or Organization
+          </p>
+
+          <div class="hero-links">
+            <a class="chip" href="mailto:your.email@example.com">your.email@example.com</a>
+            <a class="chip" href="https://example.com" target="_blank" rel="noopener noreferrer">Professional Profile</a>
+            <a class="chip" href="https://example.org" target="_blank" rel="noopener noreferrer">External Link</a>
+            <a class="chip" href="assets/placeholders/document-placeholder.pdf" target="_blank" rel="noopener noreferrer">CV / Resume</a>
+          </div>
+
+          <div class="hero-note">
+            Research Focus: lorem ipsum dolor sit amet, consectetur adipiscing elit. Replace this summary with your own themes, methods, and application areas.
+          </div>
+        </div>
+      </div>
+
+      <div class="container spotlight card-surface reveal-up delay-2">
+        <h2>Selected Papers</h2>
+        <ul class="simple-list">
+
+
+  <li><span class="paper-year">2026</span> <a href="assets/placeholders/document-placeholder.pdf" target="_blank" rel="noopener noreferrer">Lorem Ipsum for Sequential Decisions</a></li>
+
+
+
+  <li><span class="paper-year">2025</span> <a href="assets/placeholders/document-placeholder.pdf" target="_blank" rel="noopener noreferrer">Dolor Sit Amet Under Resource Constraints</a></li>
+
+
+</ul>
+      </div>
+    </section>
+
+    <section class="section alt" id="research">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Publications</p>
+          <h2>Research</h2>
+        </header>
+
+        <div class="controls card-surface reveal-up delay-1">
+          <div class="filters" role="tablist" aria-label="Paper filters">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="working">Working</button>
+            <button class="filter-btn" type="button" data-filter="journal">Journal</button>
+            <button class="filter-btn" type="button" data-filter="conference">Conference</button>
+            <button class="filter-btn" type="button" data-filter="thesis">Thesis</button>
+          </div>
+          <div class="order-controls" role="group" aria-label="Paper ordering">
+            <button class="order-btn active" type="button" data-order="chronological">Chronological</button>
+            <button class="order-btn" type="button" data-order="topic">By Topic</button>
+          </div>
+          <label class="search">
+            <span class="sr-only">Search papers</span>
+            <input id="paperSearch" type="search" placeholder="Search title, authors, venue, topic" />
+          </label>
+        </div>
+        <div data-paper-section="working" class="reveal-up delay-2">
+  <h3 class="subsection-title">Working Papers</h3>
+  <div class="paper-list">
+<article class="paper paper-collapsible card-surface" data-type="working" data-year="2026" data-topic="Sequential Decision-Making" tabindex="0" role="button" aria-expanded="false">
+  <div class="paper-header">
+    <span class="paper-year">2026</span>
+    <span class="badge working">Working</span>
+  </div>
+  <h4 class="paper-title">Lorem Ipsum for Sequential Decisions</h4>
+  <p class="paper-meta"><strong>Template Author</strong> and Coauthor Alpha, draft in progress.</p>
+
+
+  <div class="paper-links">
+
+    <a href="assets/placeholders/document-placeholder.pdf" target="_blank" rel="noopener noreferrer">Preprint</a>
+
+  </div>
+
+
+  <div class="paper-abstract" hidden>
+
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc dictum, lorem vel convallis ullamcorper, nisl libero vestibulum nibh, eget lacinia augue est vel magna. Integer iaculis, elit sed blandit suscipit, justo risus fermentum nibh, a volutpat erat erat ut leo.</p>
+
+  </div>
+
+</article>
+
+<article class="paper paper-collapsible card-surface" data-type="working" data-year="2025" data-topic="Resource Allocation" tabindex="0" role="button" aria-expanded="false">
+  <div class="paper-header">
+    <span class="paper-year">2025</span>
+    <span class="badge working">Working</span>
+  </div>
+  <h4 class="paper-title">Dolor Sit Amet Under Resource Constraints</h4>
+  <p class="paper-meta"><strong>Template Author</strong>, Coauthor Beta, and Coauthor Gamma, submitted.</p>
+
+
+  <div class="paper-links">
+
+    <a href="assets/placeholders/document-placeholder.pdf" target="_blank" rel="noopener noreferrer">PDF</a>
+
+  </div>
+
+
+  <div class="paper-abstract" hidden>
+
+    <p>Praesent congue ullamcorper lacus, at porttitor justo scelerisque a. Vivamus gravida, purus ac hendrerit lacinia, mauris libero aliquet magna, vitae lacinia erat ex non nisl. Quisque ac efficitur velit, sed elementum est.</p>
+
+  </div>
+
+</article>
+  </div>
+</div>
+
+<div data-paper-section="pub" class="reveal-up delay-3">
+  <h3 class="subsection-title">Publications</h3>
+  <div class="paper-list">
+<article class="paper paper-collapsible card-surface" data-type="journal" data-year="2024" data-topic="Service Systems" tabindex="0" role="button" aria-expanded="false">
+  <div class="paper-header">
+    <span class="paper-year">2024</span>
+    <span class="badge journal">Journal</span>
+  </div>
+  <h4 class="paper-title">Consectetur Adipiscing in Service Systems</h4>
+  <p class="paper-meta"><strong>Template Author</strong> and Collaborator One</p>
+
+  <p class="paper-venue"><em>Journal of Placeholder Research</em></p>
+
+
+  <div class="paper-links">
+
+    <a href="assets/placeholders/document-placeholder.pdf" target="_blank" rel="noopener noreferrer">Journal</a>
+
+    <a href="assets/placeholders/document-placeholder.pdf" target="_blank" rel="noopener noreferrer">Slides</a>
+
+  </div>
+
+
+  <div class="paper-abstract" hidden>
+
+    <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec sit amet accumsan sem, at sodales magna.</p>
+
+  </div>
+
+</article>
+
+<article class="paper paper-collapsible card-surface" data-type="conference" data-year="2023" data-topic="Structured Learning" tabindex="0" role="button" aria-expanded="false">
+  <div class="paper-header">
+    <span class="paper-year">2023</span>
+    <span class="badge conference">Conference</span>
+  </div>
+  <h4 class="paper-title">Ut Enim ad Minim in Structured Models</h4>
+  <p class="paper-meta"><strong>Template Author</strong> and Research Partner</p>
+
+  <p class="paper-venue"><em>International Conference on Placeholder Methods</em></p>
+
+
+  <div class="paper-links">
+
+    <a href="assets/placeholders/document-placeholder.pdf" target="_blank" rel="noopener noreferrer">Proceedings</a>
+
+  </div>
+
+
+  <div class="paper-abstract" hidden>
+
+    <p>Curabitur faucibus feugiat consequat. Donec volutpat, mi non gravida tristique, neque enim tempor velit, sed iaculis lorem nibh non dui. Donec suscipit, ipsum a fermentum pellentesque, mauris mauris dictum sapien, non pretium est lorem nec lorem.</p>
+
+  </div>
+
+</article>
+
+<article class="paper paper-collapsible card-surface" data-type="thesis" data-year="2022" data-topic="Foundations" tabindex="0" role="button" aria-expanded="false">
+  <div class="paper-header">
+    <span class="paper-year">2022</span>
+    <span class="badge thesis">Thesis</span>
+  </div>
+  <h4 class="paper-title">Template Dissertation on Applied Probability</h4>
+  <p class="paper-meta"><strong>Template Author</strong></p>
+
+  <p class="paper-venue"><em>Ph.D. Thesis, Placeholder University.</em></p>
+
+
+  <div class="paper-links">
+
+    <a href="assets/placeholders/document-placeholder.pdf" target="_blank" rel="noopener noreferrer">Thesis</a>
+
+  </div>
+
+
+  <div class="paper-abstract" hidden>
+
+    <p>Aenean commodo mauris vel iaculis scelerisque. Nulla facilisi. Cras sed magna id diam facilisis finibus. Nam et vulputate eros. Integer lobortis feugiat lacus, nec varius arcu fermentum a.</p>
+
+  </div>
+
+</article>
+  </div>
+</div>
+      </div>
+    </section>
+
+    <section class="section" id="talks">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Presentations</p>
+          <h2>Talks</h2>
+        </header>
+
+        <div class="split-grid reveal-up delay-1">
+          <article class="panel card-surface">
+            <h3>Conference Talks</h3>
+            <p class="muted">Replace these placeholder entries with your own talks.</p>
+            <ul class="stack-list">
+              <li><strong>Lorem Ipsum Methods for Example Systems</strong><br />Placeholder Conference, 2026</li>
+              <li><strong>Dolor Sit Amet in Learning and Control</strong><br />Example Workshop, 2025</li>
+              <li><strong>Consectetur Adipiscing Under Uncertainty</strong><br />Template Symposium, 2024</li>
+            </ul>
+          </article>
+
+          <article class="panel card-surface">
+            <h3>Invited Talks</h3>
+            <ul class="stack-list">
+              <li>Example University, 2026</li>
+              <li>Template Institute, 2025</li>
+              <li>Placeholder Lab, 2024</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="teaching">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Courses</p>
+          <h2>Teaching</h2>
+        </header>
+        <section class="module-section reveal-up delay-1" aria-label="Teaching courses">
+  <div class="module-grid">
+
+
+    <article class="module-card course-card card-surface">
+      <p class="timeline-year">2024-present</p>
+      <p class="course-institution">Placeholder University, Department of Example Studies</p>
+      <p class="course-status is-live">Published</p>
+      <h3>COURSE1001 Introduction to Data-Driven Decisions</h3>
+      <p>Lorem ipsum course summary for an introductory class.</p>
+
+      <a class="button" href="teaching/course-1001.html">Open course page</a>
+
+    </article>
+
+    <article class="module-card course-card card-surface">
+      <p class="timeline-year">2023-present</p>
+      <p class="course-institution">Placeholder University, School of Computing</p>
+      <p class="course-status is-live">Published</p>
+      <h3>COURSE5001 Advanced Stochastic Systems</h3>
+      <p>Placeholder graduate course focused on stochastic modeling workflows.</p>
+
+      <a class="button" href="teaching/course-5001.html">Open course page</a>
+
+    </article>
+
+    <article class="module-card course-card card-surface">
+      <p class="timeline-year">TBD</p>
+      <p class="course-institution">Institution TBD</p>
+      <p class="course-status is-soon">Coming Soon</p>
+      <h3>COURSE3000 Template Course (Coming Soon)</h3>
+      <p>This card demonstrates unpublished-course behavior in the home teaching hub.</p>
+
+      <p class="muted">Course page coming soon.</p>
+
+    </article>
+
+
+  </div>
+</section>
+      </div>
+    </section>
+
+    <section class="section" id="team">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Advising</p>
+          <h2>Team</h2>
+        </header>
+
+        <div class="team-wrap reveal-up delay-1">
+          <article class="panel card-surface">
+            <h3>Current Members</h3>
+            <div class="student-grid">
+              <div class="student-card card-surface"><p class="student-name">Member One</p><p class="student-note">Ph.D. Candidate (2025-present)</p></div>
+              <div class="student-card card-surface"><p class="student-name">Member Two</p><p class="student-note">M.S. Student (2024-present)</p></div>
+              <div class="student-card card-surface"><p class="student-name">Member Three</p><p class="student-note">Research Assistant (2025-present)</p></div>
+            </div>
+          </article>
+
+          <article class="panel card-surface">
+            <h3>Alumni</h3>
+            <div class="student-grid">
+              <div class="student-card card-surface">
+                <p class="student-name">Alumni One</p>
+                <p class="student-note">Ph.D. (2020-2024)</p>
+                <p class="student-placement">Current role: Placeholder Company, Research Scientist.</p>
+              </div>
+              <div class="student-card card-surface">
+                <p class="student-name">Alumni Two</p>
+                <p class="student-note">M.S. (2021-2023)</p>
+                <p class="student-placement">Current role: Example Organization, Data Analyst.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="about">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Biography</p>
+          <h2>About</h2>
+        </header>
+
+        <div class="split-grid reveal-up delay-1">
+          <article class="panel card-surface">
+            <h3>Bio</h3>
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur porttitor est at turpis posuere,
+              in sagittis eros fermentum. Replace this paragraph with a concise biography and current research profile.
+            </p>
+            <p>
+              Add your education background, prior appointments, and collaborators here. You can also include links,
+              for example to <a href="https://example.edu" target="_blank" rel="noopener noreferrer">your department</a>.
+            </p>
+          </article>
+
+          <article class="panel card-surface">
+            <h3>Education</h3>
+            <div class="timeline">
+              <div class="timeline-item card-surface">
+                <p class="timeline-year">2018-2022</p>
+                <p class="timeline-title">Ph.D. in Placeholder Field</p>
+                <p class="timeline-copy">Placeholder University, City, Country. Dissertation: <a href="assets/placeholders/document-placeholder.pdf" target="_blank" rel="noopener noreferrer">Download PDF</a>.</p>
+              </div>
+              <div class="timeline-item card-surface">
+                <p class="timeline-year">2014-2018</p>
+                <p class="timeline-title">B.S. in Placeholder Field</p>
+                <p class="timeline-copy">Example University, City, Country.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <article class="panel card-surface about-interests reveal-up delay-2">
+          <h3>Research Interests</h3>
+          <div class="tag-cloud">
+            <span class="tag">Topic One</span>
+            <span class="tag">Topic Two</span>
+            <span class="tag">Topic Three</span>
+            <span class="tag">Topic Four</span>
+            <span class="tag">Topic Five</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="blog">
+      <div class="container">
+        <header class="section-header reveal-up">
+          <p class="eyebrow">Writing</p>
+          <h2>Blog</h2>
+        </header>
+
+        <div class="blog-grid" id="recentPosts" aria-live="polite">
+
+
+<article class="blog-card card-surface">
+  <div class="blog-meta"><time datetime="2026-02-09">February 09, 2026</time><span class="blog-tag">template</span><span class="blog-tag">writing</span></div>
+  <h3><a href="blogs/2026-02-09-latex_style_guide.html">Template Post: Writing Style Guide</a></h3>
+  <p>Placeholder guide post with reusable structure and formatting examples.</p>
+  <a href="blogs/2026-02-09-latex_style_guide.html">Read post</a>
+</article>
+
+<article class="blog-card card-surface">
+  <div class="blog-meta"><time datetime="2026-02-07">February 07, 2026</time><span class="blog-tag">template</span><span class="blog-tag">notes</span></div>
+  <h3><a href="blogs/2026-02-07-real_analysis.html">Template Post: Lorem Ipsum Notes</a></h3>
+  <p>Placeholder post demonstrating long-form markdown content for a template site.</p>
+  <a href="blogs/2026-02-07-real_analysis.html">Read post</a>
+</article>
+
+
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Site Template</p>
+      <p>Replace this footer text with your organization or custom note.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top" type="button" aria-label="Back to top">Top</button>
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['$', '$'], ['\\(', '\\)']],
+        displayMath: [['$$', '$$'], ['\\[', '\\]']],
+        processEscapes: true,
+        macros: {
+          bm: ['\\boldsymbol{#1}', 1]
+        }
+      },
+      options: {
+        skipHtmlTags: ['script', 'noscript', 'style', 'textarea', 'pre', 'code']
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+  <script src="js/core/utils.js" defer></script>
+  <script src="js/core/theme.js" defer></script>
+  <script src="js/core/nav.js" defer></script>
+  <script src="js/core/analytics.js" defer></script>
+  <script src="js/core/back_to_top.js" defer></script>
+  <script src="js/pages/research.js" defer></script>
+  <script src="js/site.js" defer></script>
+
+</body>
+</html>
