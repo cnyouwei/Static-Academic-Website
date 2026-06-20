@@ -1,0 +1,31 @@
+{
+  "_comment": "Talks shown in the site #talks section. Conference talks: each entry is a talk title with the venues where it was presented; by_coauthor marks venues where a co-author presented (rendered with *). Invited talks: host + years.",
+  "coauthor_note": "* Presented by co-authors",
+  "conference_talks": [
+    {
+      "title": "Lorem Ipsum Methods for Example Systems",
+      "venues": [
+        { "venue": "Placeholder Conference on Methods, 2026" },
+        { "venue": "Example Workshop on Applications, 2025", "by_coauthor": true }
+      ]
+    },
+    {
+      "title": "Dolor Sit Amet Under Resource Constraints",
+      "venues": [
+        { "venue": "International Conference on Placeholder Methods, 2025" }
+      ]
+    },
+    {
+      "title": "Consectetur Adipiscing in Service Systems",
+      "venues": [
+        { "venue": "Annual Placeholder Symposium, 2024" },
+        { "venue": "Regional Example Meeting, 2024", "by_coauthor": true }
+      ]
+    }
+  ],
+  "invited_talks": [
+    { "host": "Department of Example Studies, Placeholder University", "years": [2025] },
+    { "host": "School of Computing, Example University", "years": [2024] },
+    { "host": "Placeholder Research Lab", "years": [2023, 2024] }
+  ]
+}

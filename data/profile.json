@@ -1,0 +1,59 @@
+{
+  "name": "Your Name",
+  "tagline": "Research Area · Methodology",
+  "position": [
+    "Your Title",
+    "Department or Team",
+    "Institution or Organization"
+  ],
+  "email": "your.email@example.com",
+  "avatar": {
+    "src": "assets/placeholders/avatar.svg",
+    "width": 440,
+    "height": 440,
+    "alt": "Placeholder portrait"
+  },
+  "links": [
+    { "label": "your.email@example.com", "url": "mailto:your.email@example.com" },
+    { "label": "Google Scholar", "url": "https://example.com" },
+    { "label": "ORCID", "url": "https://example.com" },
+    { "label": "CV", "url": "CV.pdf" }
+  ],
+  "research_focus": "Research Focus: Replace this sentence with a short statement of your research focus. Lorem ipsum dolor sit amet, consectetur adipiscing elit, describing the questions you study, the methods you use, and the settings where your work applies.",
+  "research_interest_tags": [
+    "Topic One",
+    "Topic Two",
+    "Topic Three",
+    "Topic Four",
+    "Topic Five",
+    "Topic Six"
+  ],
+  "bio": [
+    "Your Name is a placeholder profile for this template site. Replace this paragraph with a concise biography: your current appointment, the broad area you work in, and the kinds of problems you care about. You can link inline, for example to [your department](https://example.edu).",
+    "Add your education background, prior appointments, and notable collaborations here. This second paragraph is optional and can be removed by editing data/profile.json."
+  ],
+  "education": [
+    {
+      "degree": "Ph.D. in Placeholder Field",
+      "institution": "Placeholder University",
+      "location": "City, Country",
+      "period": "20XX–20XX",
+      "thesis": {
+        "title": "Template Dissertation Title",
+        "url": "assets/placeholders/document-placeholder.pdf"
+      }
+    },
+    {
+      "degree": "B.S. in Placeholder Field",
+      "institution": "Example University",
+      "location": "City, Country",
+      "period": "20XX–20XX"
+    }
+  ],
+  "site": {
+    "title": "Your Name",
+    "meta_description": "Your Name — placeholder academic website built from a data-driven static site template. Replace this description in data/profile.json.",
+    "ga_id": "G-XXXXXXXXXX",
+    "footer_affiliation": "Department or Team, Institution or Organization"
+  }
+}

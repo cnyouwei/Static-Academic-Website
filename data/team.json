@@ -1,0 +1,35 @@
+{
+  "_comment": "Students for the site #team section. status: current|former. degree as displayed. Optional: coadvisor, thesis, placement, institution_note.",
+  "students": [
+    {
+      "name": "Member One",
+      "degree": "Ph.D.",
+      "period": "2025–present",
+      "status": "current"
+    },
+    {
+      "name": "Member Two",
+      "degree": "MPhil",
+      "period": "2024–present",
+      "status": "current"
+    },
+    {
+      "name": "Alumni One",
+      "degree": "Ph.D.",
+      "period": "2020–2024",
+      "status": "former",
+      "thesis": "Template Dissertation Title",
+      "placement": "Research Scientist, Placeholder Company"
+    },
+    {
+      "name": "Alumni Two",
+      "degree": "MPhil",
+      "period": "2021–2023",
+      "status": "former",
+      "institution_note": "Example Campus",
+      "coadvisor": "Co-Advisor Name",
+      "thesis": "Another Template Thesis Title",
+      "placement": "Data Analyst, Example Organization"
+    }
+  ]
+}

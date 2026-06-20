@@ -1,0 +1,108 @@
+{
+  "_comment": "Single source of truth for all papers. Fields: type = working|journal|conference|thesis. For publications use venue + optional volume/number/pages; for working papers use status (and optional note). selected = appears in Home 'Selected Papers'. Author annotations (optional): student_authors, alphabetical, corresponding. highlight_authors are wrapped to stand out in author lists.",
+  "highlight_authors": ["Your Name"],
+  "papers": [
+    {
+      "id": "working-template-method-1",
+      "type": "working",
+      "year": 2026,
+      "title": "Lorem Ipsum for Sequential Decisions",
+      "selected": true,
+      "topic": "Sequential Decision-Making",
+      "authors": ["Your Name", "Coauthor Alpha"],
+      "corresponding": ["Your Name"],
+      "status": "Working paper",
+      "note": "Draft in progress.",
+      "abstract": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc dictum, lorem vel convallis ullamcorper, nisl libero vestibulum nibh, eget lacinia augue est vel magna. Integer iaculis, elit sed blandit suscipit, justo risus fermentum nibh, a volutpat erat erat ut leo. Inline math such as $x^2 + y^2 = z^2$ renders in the abstract.",
+      "links": [
+        { "label": "Preprint", "url": "assets/placeholders/document-placeholder.pdf" }
+      ]
+    },
+    {
+      "id": "working-template-method-2",
+      "type": "working",
+      "year": 2025,
+      "title": "Dolor Sit Amet Under Resource Constraints",
+      "selected": true,
+      "topic": "Resource Allocation",
+      "authors": ["Your Name", "Coauthor Beta", "Coauthor Gamma"],
+      "student_authors": ["Coauthor Beta"],
+      "alphabetical": true,
+      "corresponding": ["Your Name"],
+      "status": "Under review at Journal of Placeholder Research",
+      "abstract": "Praesent congue ullamcorper lacus, at porttitor justo scelerisque a. Vivamus gravida, purus ac hendrerit lacinia, mauris libero aliquet magna, vitae lacinia erat ex non nisl. Quisque ac efficitur velit, sed elementum est.",
+      "links": []
+    },
+    {
+      "id": "publication-template-journal-1",
+      "type": "journal",
+      "year": 2024,
+      "title": "Consectetur Adipiscing in Service Systems",
+      "selected": true,
+      "topic": "Service Systems",
+      "authors": ["Your Name", "Collaborator One"],
+      "alphabetical": true,
+      "venue": "Journal of Placeholder Research",
+      "volume": "12",
+      "number": "3",
+      "pages": "101-128",
+      "abstract": "Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Donec sit amet accumsan sem, at sodales magna.",
+      "links": [
+        { "label": "Journal", "url": "https://example.com" },
+        { "label": "PDF", "url": "assets/placeholders/document-placeholder.pdf" },
+        { "label": "Slides", "url": "assets/placeholders/document-placeholder.pdf" }
+      ]
+    },
+    {
+      "id": "publication-template-conference-1",
+      "type": "conference",
+      "year": 2023,
+      "title": "Ut Enim ad Minim in Structured Models",
+      "selected": false,
+      "topic": "Structured Learning",
+      "authors": ["Your Name", "Research Partner"],
+      "corresponding": ["Your Name"],
+      "venue": "International Conference on Placeholder Methods (ICPM 2023)",
+      "pages": "1-15",
+      "abstract": "Curabitur faucibus feugiat consequat. Donec volutpat, mi non gravida tristique, neque enim tempor velit, sed iaculis lorem nibh non dui. Donec suscipit, ipsum a fermentum pellentesque, mauris mauris dictum sapien, non pretium est lorem nec lorem.",
+      "links": [
+        { "label": "Proceedings", "url": "https://example.com" },
+        { "label": "PDF", "url": "assets/placeholders/document-placeholder.pdf" }
+      ]
+    },
+    {
+      "id": "publication-template-journal-2",
+      "type": "journal",
+      "year": 2022,
+      "title": "Quis Nostrud Exercitation for Dynamic Systems",
+      "selected": false,
+      "topic": "Sequential Decision-Making",
+      "authors": ["Collaborator Two", "Your Name"],
+      "alphabetical": true,
+      "venue": "Placeholder Transactions on Modeling",
+      "volume": "8",
+      "number": "1",
+      "pages": "1-21",
+      "abstract": "Nam luctus, est vitae tincidunt tincidunt, quam est vulputate enim, ut pretium magna lorem vel justo. Integer sodales risus eros, sit amet congue lorem luctus ut. Aenean commodo mauris vel iaculis scelerisque.",
+      "links": [
+        { "label": "Journal", "url": "https://example.com" },
+        { "label": "PDF", "url": "assets/placeholders/document-placeholder.pdf" }
+      ]
+    },
+    {
+      "id": "publication-template-thesis-1",
+      "type": "thesis",
+      "year": 2021,
+      "title": "Template Dissertation on Applied Probability",
+      "selected": false,
+      "topic": "Foundations",
+      "authors": ["Your Name"],
+      "venue": "Ph.D. Thesis, Placeholder University.",
+      "abstract": "Aenean commodo mauris vel iaculis scelerisque. Nulla facilisi. Cras sed magna id diam facilisis finibus. Nam et vulputate eros. Integer lobortis feugiat lacus, nec varius arcu fermentum a.",
+      "links": [
+        { "label": "Thesis", "url": "https://example.com" },
+        { "label": "PDF", "url": "assets/placeholders/document-placeholder.pdf" }
+      ]
+    }
+  ]
+}

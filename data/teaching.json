@@ -1,0 +1,88 @@
+{
+  "_comment": "Courses shown in the site #teaching hub. published: true generates a course page at teaching/<slug>.html; published: false shows a Coming Soon card. Module link_url may point to assets/..., an external URL, or a generated blogs/<slug>.html page.",
+  "courses": [
+    {
+      "slug": "course-1001",
+      "code": "COURSE1001",
+      "title": "Introduction to Data-Driven Decisions",
+      "period": "2024–present",
+      "institution": "Placeholder University, Department of Example Studies",
+      "summary": "Lorem ipsum course summary for an introductory class.",
+      "published": true,
+      "overview": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse potenti. Donec tincidunt risus ut facilisis pharetra. Replace this overview with your own course description.",
+      "audience": "Undergraduate students in engineering, business, and data science.",
+      "prerequisites": "Basic calculus, basic probability, and introductory programming.",
+      "outcomes": [
+        "Formulate decision problems from ambiguous real-world descriptions.",
+        "Build simple probabilistic models for uncertainty quantification.",
+        "Interpret model output and communicate actionable recommendations.",
+        "Evaluate tradeoffs among accuracy, robustness, and implementation cost."
+      ],
+      "modules": [
+        {
+          "code": "M1",
+          "title": "Foundations",
+          "description": "Core terminology, problem framing, and baseline quantitative tools.",
+          "link_label": "Open Handout",
+          "link_url": "assets/placeholders/document-placeholder.pdf"
+        },
+        {
+          "code": "M2",
+          "title": "Modeling",
+          "description": "Building and validating simple predictive and optimization models.",
+          "link_label": "Open Slides",
+          "link_url": "assets/placeholders/document-placeholder.pdf"
+        },
+        {
+          "code": "M3",
+          "title": "Companion Note",
+          "description": "A worked example written up as a blog post, to show cross-linking from a course page.",
+          "link_label": "Open Blog Post",
+          "link_url": "blogs/example-post.html"
+        }
+      ]
+    },
+    {
+      "slug": "course-5001",
+      "code": "COURSE5001",
+      "title": "Advanced Stochastic Systems",
+      "period": "2023–present",
+      "institution": "Placeholder University, School of Computing",
+      "summary": "Placeholder graduate course focused on stochastic modeling workflows.",
+      "published": true,
+      "overview": "Nam luctus, est vitae tincidunt tincidunt, quam est vulputate enim, ut pretium magna lorem vel justo. Integer sodales risus eros, sit amet congue lorem luctus ut.",
+      "audience": "Graduate students in analytics and operations.",
+      "prerequisites": "Probability theory, linear algebra, and statistical inference.",
+      "outcomes": [
+        "Develop queueing and Markovian models for dynamic systems.",
+        "Derive approximation methods and assess numerical stability.",
+        "Compare simulation and analytic methods under practical constraints."
+      ],
+      "modules": [
+        {
+          "code": "G1",
+          "title": "Markov Models",
+          "description": "State-space construction, transitions, and steady-state analysis.",
+          "link_label": "Open Handout",
+          "link_url": "assets/placeholders/document-placeholder.pdf"
+        },
+        {
+          "code": "G2",
+          "title": "Queueing Approximations",
+          "description": "Fluid and diffusion approximations for large-scale systems.",
+          "link_label": "Open Slides",
+          "link_url": "assets/placeholders/document-placeholder.pdf"
+        }
+      ]
+    },
+    {
+      "slug": "course-3000",
+      "code": "COURSE3000",
+      "title": "Template Course (Coming Soon)",
+      "period": "TBD",
+      "institution": "Institution TBD",
+      "summary": "This card demonstrates unpublished-course behavior in the home teaching hub.",
+      "published": false
+    }
+  ]
+}

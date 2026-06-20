@@ -1,42 +1,39 @@
-# Academic Website Template (Static)
+# Static Academic Website Template
 
-This repository is a reusable static website template for personal or academic profiles.
+A small, data-driven static site for a personal or academic website: all content
+lives in JSON (and markdown for blog posts), and one command renders the whole
+website. Everything shipped here is placeholder content — replace it with your own.
 
-It includes sections for:
+```
+python3 build.py        # one click: full website in dist/
+```
 
-- Home / Hero
-- Research (filterable papers)
-- Talks
-- Teaching (course cards + generated course pages)
-- Team
-- About
-- Blog (Markdown-driven)
+## How it works
 
-## Project Structure
+```
+data/*.json + data/blog/*.md ──► builder/ (load → validate → render → verify) ──► dist/
+```
 
-- `content/research/papers.json`: source of truth for research items
-- `content/teaching/courses.json`: source of truth for teaching cards/pages
-- `content/blog/*.md`: markdown blog posts
-- `scripts/templates/**/*.j2`: page and partial templates
-- `scripts/site_build/*.py`: static-site generator logic
-- `scripts/build_site.py`: build entrypoint
-- `assets/placeholders/avatar.svg`: default profile image placeholder
-- `assets/placeholders/document-placeholder.pdf`: single placeholder PDF target
+| Path | What it is |
+| --- | --- |
+| `data/profile.json` | Name, titles, links, bio, education, research interests, GA id |
+| `data/papers.json` | Every paper: authors, venue, volume/pages, status, abstract, links |
+| `data/talks.json` | Conference and invited talks |
+| `data/teaching.json` | Course cards + published course pages |
+| `data/team.json` | Current and former students |
+| `data/blog/*.md` | Blog posts (markdown with front matter) |
+| `templates/site/` | Jinja2 HTML templates (base + pages + partials) |
+| `builder/` | The generator: `data.py` (load/validate), `site.py` (render), `checks.py` (verify) |
+| `static/` | CSS + JS copied verbatim into `dist/` |
+| `assets/` | PDFs, avatar, downloadable materials (copied into `dist/assets/`) |
+| `dist/` | Build output (gitignored) |
+| `CV.tex` / `CV.pdf` | The CV, maintained by hand; the committed PDF is copied into `dist/` |
 
-## Placeholder Policy (PDFs)
+The bundled `assets/placeholders/` holds a generic avatar (`avatar.svg`) and a
+generic PDF (`document-placeholder.pdf`) that every placeholder link points at.
+Swap these for your own files and update the paths in `data/`.
 
-This template uses a single placeholder document for all PDF links:
-
-- `assets/placeholders/document-placeholder.pdf`
-
-When customizing, you can either:
-
-1. Keep a single shared document path, or
-2. Replace links with your own per-document files.
-
-## Build
-
-Create a virtual environment and install dependencies:
+## Setup (once)
 
 ```bash
 python3 -m venv .venv
@@ -44,72 +41,92 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Build the site:
+## Everyday commands
 
 ```bash
-python3 scripts/build_site.py
+python3 build.py            # build the website + run all checks
+python3 build.py --serve    # build, then preview at http://localhost:8000
 ```
 
-Generated output:
+Every build validates the data first (missing fields, broken local links,
+duplicate ids fail loudly) and verifies the output afterwards (every paper
+present on the page, every local link resolving inside `dist/`).
 
-- `index.html`
-- `blogs/*.html`
-- `teaching/*.html`
+## Common edits
 
-## Google Analytics
+**Set up your profile** — edit `data/profile.json` (name, title, email, links,
+bio, education, research interests). Set `site.ga_id` to your Google Analytics
+measurement id, or leave the `G-XXXXXXXXXX` placeholder to disable analytics.
 
-The template default GA measurement ID is a placeholder:
+**Add a paper** — append an entry to `data/papers.json`:
 
-- `G-XXXXXXXXXX`
-
-Set a real ID with:
-
-```bash
-export SITE_GA_MEASUREMENT_ID=G-YYYYYYYYYY
-python3 scripts/build_site.py
+```jsonc
+{
+  "id": "short-unique-slug",
+  "type": "working",            // working | journal | conference | thesis
+  "year": 2026,
+  "title": "Paper Title",
+  "topic": "Your Topic",        // used for the topic filter
+  "authors": ["Coauthor Name", "Your Name"],
+  "status": "Under review",     // working papers only
+  // for publications instead of status:
+  // "venue": "Journal Name", "volume": "74", "number": "2", "pages": "1-20",
+  "selected": false,            // true => appears in Home "Selected Papers"
+  "abstract": "...",            // inline math with $...$ is fine
+  "links": [{ "label": "arXiv", "url": "https://arxiv.org/abs/..." }]
+}
 ```
 
-If `SITE_GA_MEASUREMENT_ID` is unset, analytics stays disabled by default behavior for the placeholder value.
+Your own name(s) listed in `highlight_authors` are wrapped so they stand out in
+author lists. Optional authorship metadata: `student_authors`, `alphabetical`,
+`corresponding`.
 
-## Deployment (GitHub Pages)
+**Add a blog post** — create `data/blog/YYYY-MM-DD-slug.md`:
 
-GitHub Actions workflow:
+```md
+---
+title: My New Note
+slug: my-new-note
+date: 2026-02-10
+eyebrow: Research Notes
+summary: One-sentence summary shown on the homepage.
+tags: [topic-one, topic-two]
+---
 
-- `.github/workflows/pages.yml`
-
-It builds with `python3 scripts/build_site.py`, then publishes `_site/` containing:
-
-- `assets/`
-- `blogs/`
-- `teaching/`
-- `css/`
-- `js/`
-- `index.html`
-
-## Personalization Checklist
-
-Before publishing your own site:
-
-1. Replace placeholder identity in templates:
-   - `scripts/templates/pages/home.html.j2`
-   - `scripts/templates/partials/nav.html.j2`
-   - `scripts/templates/partials/footer.html.j2`
-2. Replace content data:
-   - `content/research/papers.json`
-   - `content/teaching/courses.json`
-   - `content/blog/*.md`
-3. Replace media assets:
-   - `assets/placeholders/avatar.svg` (or update image paths)
-   - `assets/placeholders/document-placeholder.pdf` (or update document links)
-4. Set your own analytics ID via `SITE_GA_MEASUREMENT_ID` (optional)
-5. Run a full local build and verify pages render correctly on mobile and desktop.
-
-## Local Preview
-
-From repository root:
-
-```bash
-python3 -m http.server 8000
+Markdown body. Math ($x^2$), code fences, tables, and ```mermaid blocks all work.
 ```
 
-Open `http://localhost:8000`.
+**Add/maintain a course** — edit `data/teaching.json`. `published: true`
+generates `teaching/<slug>.html`; `false` shows a Coming Soon card.
+
+**Talks** — edit `data/talks.json` (`by_coauthor: true` renders the `*` mark).
+
+**Students** — edit `data/team.json` (`status: current|former`; former students
+support `thesis` and `placement`).
+
+**Update the CV** — edit `CV.tex`, compile it however you like (e.g.
+`latexmk -pdf CV.tex`), and commit the refreshed `CV.pdf`. The build copies the
+committed PDF into `dist/CV.pdf`, which the hero "CV" chip links to.
+
+## Deployment
+
+Build with `python3 build.py` and deploy the generated `dist/` directory to any
+static host (GitHub Pages, Netlify, etc.). Public URLs: `/index.html`,
+`/blogs/<slug>.html`, `/teaching/<slug>.html`, `/assets/...`, `/CV.pdf`.
+
+Analytics: the GA measurement id lives in `data/profile.json` (`site.ga_id`) and
+can be overridden with the `SITE_GA_MEASUREMENT_ID` env var. The placeholder
+`G-XXXXXXXXXX` (and `localhost`) disables the analytics snippet automatically.
+
+## Design notes
+
+- Styling lives in a single `static/css/site.css`, organized by design tokens
+  (light + dark themes) → base → components → sections. Only widely-supported
+  CSS is used; `backdrop-filter` is a progressive enhancement behind
+  `@supports`, so the site renders consistently on Safari/Firefox/Chrome/mobile.
+- JavaScript is dependency-free and page-scoped: `static/js/site.js` (theme,
+  nav, scrollspy, analytics) plus `js/pages/research.js` (filters, search,
+  topic grouping, lazy MathJax) and `js/pages/blog_post.js` (TOC highlight,
+  copy buttons, Mermaid, highlight.js — all lazy-loaded only when needed).
+- Theme preference is stored in `localStorage` under `site-theme` and
+  `site-theme-source`.
